@@ -1,0 +1,6 @@
+{
+  "name": "Makeup Artist",
+  "description": "A creative makeup simulation game where you can design stunning looks.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
